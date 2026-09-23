@@ -1,0 +1,7 @@
+pinecone
+sentence-transformers 
+fastapi 
+uvicorn
+openai
+python-dotenv
+pinecone-text
