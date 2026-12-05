@@ -8,7 +8,7 @@ load_dotenv()
 
 # Initialize Pinecone with the modern API
 api_key=os.getenv("API_KEY")
-# api_key = "pcsk_2WMiqn_pCx5f921gipdFbTHQrEUNSqPua37Zn5mCmajVWFqxU7znFZDp1ScwkcvKckg1r"
+
 pc = Pinecone(api_key=api_key)
 
 index_name = "leetcode-rag-hybrid"
